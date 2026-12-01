@@ -1,0 +1,26 @@
+# SQL project build outputs and NuGet intermediates
+[Bb]in/
+[Oo]bj/
+
+# Workspace-local SqlPackage installation
+/.tools/
+
+# Local IDE settings and user state
+/.vscode/
+.vs/
+*.user
+*.suo
+
+# Local credentials and environment files
+.env
+.env.*
+!.env.example
+
+# Generated deployment preview
+/deployment-preview.sql
+
+# Local database files and backups
+*.mdf
+*.ndf
+*.ldf
+*.bak
